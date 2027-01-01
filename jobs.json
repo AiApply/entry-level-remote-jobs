@@ -1,7 +1,762 @@
 {
- "updated": "2026-12-31T03:17:51+00:00",
- "count": 143,
+ "updated": "2027-01-01T03:17:33+00:00",
+ "count": 166,
  "jobs": [
+  {
+   "id": "Qxpu8d9ALzIqX3l",
+   "title": "Partnerships Performance Coordinator",
+   "company": "Entreprenista",
+   "url": "https://aiapply.co/jobs/Qxpu8d9ALzIqX3l?l=2250f&utm_source=github&utm_medium=readme&utm_content=Qxpu8d9ALzIqX3l&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Marketing"
+   ],
+   "skills": [
+    "Affiliate Marketing",
+    "Affiliate Platforms",
+    "Campaign Management",
+    "Data Analysis",
+    "Google Analytics 4",
+    "Marketing Analytics",
+    "Marketing Reporting",
+    "Partnership Marketing",
+    "Performance Marketing",
+    "Project Management"
+   ],
+   "posted": "2027-01-01T00:00:00Z"
+  },
+  {
+   "id": "S7eACFabf0EVMZP",
+   "title": "401(k) New Business System Setup Specialist - Entry Level",
+   "company": "Employee Fiduciary, LLC",
+   "url": "https://aiapply.co/jobs/S7eACFabf0EVMZP?l=2250f&utm_source=github&utm_medium=readme&utm_content=S7eACFabf0EVMZP&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Attention to detail",
+    "Client onboarding",
+    "CRM systems",
+    "Data entry",
+    "Document preparation",
+    "Microsoft Excel",
+    "Microsoft Office",
+    "Recordkeeping",
+    "Relius Administration",
+    "Retirement plan administration"
+   ],
+   "posted": "2026-12-31T19:36:27Z"
+  },
+  {
+   "id": "4HSFhxXAibel2N5",
+   "title": "Software Engineer (C++/Java)",
+   "company": "Databento",
+   "url": "https://aiapply.co/jobs/4HSFhxXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4HSFhxXAibel2N5&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "algorithms",
+    "C#",
+    "C++",
+    "CPU architecture",
+    "data structures",
+    "multithreading",
+    "network I/O",
+    "Rust",
+    "serialization",
+    "systems programming"
+   ],
+   "posted": "2026-12-31T19:13:03Z"
+  },
+  {
+   "id": "APqGFvyy13eONSw",
+   "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
+   "company": "Anthropic",
+   "url": "https://aiapply.co/jobs/APqGFvyy13eONSw?l=2250f&utm_source=github&utm_medium=readme&utm_content=APqGFvyy13eONSw&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "CA"
+   ],
+   "salary_min": 200200.0,
+   "salary_max": 200200.0,
+   "salary_period": "year",
+   "experience": "Trainee",
+   "job_type": "Full-time",
+   "categories": [
+    "Science & Research"
+   ],
+   "skills": [
+    "AI safety and societal impact",
+    "Communication",
+    "Data analysis",
+    "Economics",
+    "Empirical research",
+    "Policy analysis",
+    "Python programming",
+    "Research methodology"
+   ],
+   "posted": "2026-12-31T18:57:33Z"
+  },
+  {
+   "id": "HIqteKv98UK2cy5",
+   "title": "Legal Associate, Commercial (Insurtech, Remote)",
+   "company": "Jerry.ai",
+   "url": "https://aiapply.co/jobs/HIqteKv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HIqteKv98UK2cy5&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "AZ",
+    "CA",
+    "CO",
+    "FL",
+    "GA",
+    "IL",
+    "MA",
+    "NV",
+    "NJ",
+    "NC",
+    "OR",
+    "TN",
+    "TX",
+    "UT",
+    "VA"
+   ],
+   "salary_min": 80000.0,
+   "salary_max": 110000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Legal"
+   ],
+   "skills": [
+    "Consumer protection",
+    "Contract drafting",
+    "Contract review",
+    "Insurance law",
+    "Legal research",
+    "Legal writing",
+    "Licensing",
+    "Negotiation",
+    "Privacy law",
+    "Regulatory compliance"
+   ],
+   "posted": "2026-12-31T17:29:13Z"
+  },
+  {
+   "id": "X5JxH7f0LmV6Fs4",
+   "title": "Business Analyst",
+   "company": "Keystone National Insurance Company",
+   "url": "https://aiapply.co/jobs/X5JxH7f0LmV6Fs4?l=2250f&utm_source=github&utm_medium=readme&utm_content=X5JxH7f0LmV6Fs4&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 80000.0,
+   "salary_max": 100000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Business analysis",
+    "Business requirements gathering",
+    "Insurance industry knowledge",
+    "Product and application analysis",
+    "Software development lifecycle (SDLC)",
+    "Software requirements specification",
+    "Software testing",
+    "Stakeholder communication",
+    "Technical documentation",
+    "User acceptance testing"
+   ],
+   "posted": "2026-12-31T15:37:17Z"
+  },
+  {
+   "id": "Tjk5S8tJrNze0Qp",
+   "title": "Designer",
+   "company": "Block",
+   "url": "https://aiapply.co/jobs/Tjk5S8tJrNze0Qp?l=2250f&utm_source=github&utm_medium=readme&utm_content=Tjk5S8tJrNze0Qp&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "CA"
+   ],
+   "salary_min": 95000.0,
+   "salary_max": 167500.0,
+   "salary_period": "year",
+   "experience": "Trainee",
+   "job_type": "Full-time",
+   "categories": [
+    "Art & Design"
+   ],
+   "skills": [
+    "AI tools",
+    "Color theory",
+    "Design systems",
+    "Interaction design",
+    "Motion design",
+    "Prototyping",
+    "Sketching",
+    "Typography",
+    "User flows",
+    "Visual design"
+   ],
+   "posted": "2026-12-31T14:07:06Z"
+  },
+  {
+   "id": "bqg0ZtrG6s4ta3T",
+   "title": "Compliance Analyst I",
+   "company": "Ultimus Fund Solutions",
+   "url": "https://aiapply.co/jobs/bqg0ZtrG6s4ta3T?l=2250f&utm_source=github&utm_medium=readme&utm_content=bqg0ZtrG6s4ta3T&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 50000.0,
+   "salary_max": 85000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Adobe Acrobat",
+    "Analytical Skills",
+    "Compliance Testing",
+    "Financial Analysis",
+    "Microsoft Office",
+    "Mutual Fund Compliance",
+    "Organizational Skills",
+    "Regulatory Compliance",
+    "Regulatory Reporting",
+    "Securities Regulations"
+   ],
+   "posted": "2026-12-31T05:00:00Z"
+  },
+  {
+   "id": "6aKChGH5JZ6Vhn3",
+   "title": "EDI Specialist",
+   "company": "DentalXChange",
+   "url": "https://aiapply.co/jobs/6aKChGH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aKChGH5JZ6Vhn3&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 41600.0,
+   "salary_max": 47840.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "CuteFTP",
+    "EDI",
+    "EDI Troubleshooting",
+    "Microsoft Excel",
+    "Microsoft Outlook",
+    "Notepad++",
+    "SQL Server Management Studio",
+    "UltraEdit",
+    "X12",
+    "XML"
+   ],
+   "posted": "2026-12-31T01:55:05Z"
+  },
+  {
+   "id": "qUyuaIiCK0LFpYS",
+   "title": "Associate Technical Product Manager (AI Builder)",
+   "company": "North Haven Solutions",
+   "url": "https://aiapply.co/jobs/qUyuaIiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUyuaIiCK0LFpYS&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "AI-Assisted Development",
+    "Generative AI",
+    "Product Management",
+    "Product Specification",
+    "Prototyping",
+    "Relational Databases",
+    "Software Testing",
+    "SQL",
+    "User Research",
+    "User Story Writing"
+   ],
+   "posted": "2026-12-31T00:59:20Z"
+  },
+  {
+   "id": "0NzvankW1HFPjOC",
+   "title": "Payer Contract Analyst",
+   "company": "Altru Health System",
+   "url": "https://aiapply.co/jobs/0NzvankW1HFPjOC?l=2250f&utm_source=github&utm_medium=readme&utm_content=0NzvankW1HFPjOC&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 60715.2,
+   "salary_max": 91083.2,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Billing and coding compliance",
+    "Data analysis",
+    "Financial analysis",
+    "Healthcare reimbursement",
+    "Internal auditing",
+    "Medicare reimbursement",
+    "Payer contract analysis",
+    "Regulatory research",
+    "Report development",
+    "Risk scoring"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "4vAWzQXAibel2N5",
+   "title": "Data Scientist I",
+   "company": "Centene Corporation",
+   "url": "https://aiapply.co/jobs/4vAWzQXAibel2N5?l=2250f&utm_source=github&utm_medium=readme&utm_content=4vAWzQXAibel2N5&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "MO",
+    "FL"
+   ],
+   "salary_min": 70100.0,
+   "salary_max": 126200.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Big data analytics",
+    "Data acquisition and transformation",
+    "Data mining",
+    "Data modeling",
+    "Data science",
+    "Exploratory data analysis",
+    "Machine learning",
+    "Predictive modeling",
+    "Statistical modeling",
+    "Structured and unstructured data analysis"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "4vrxNeXAibel2N5",
+   "title": "Technician II",
+   "company": "ChemTreat",
+   "url": "https://aiapply.co/jobs/4vrxNeXAibel2N5?l=dd5a4&utm_source=github&utm_medium=readme&utm_content=4vrxNeXAibel2N5&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "AL"
+   ],
+   "salary_min": 45760.0,
+   "salary_max": 62400.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Engineering"
+   ],
+   "skills": [
+    "Analytical skills",
+    "Chemical dosing",
+    "Customer communication",
+    "Data documentation and reporting",
+    "Microsoft Office",
+    "Problem-solving",
+    "Pump calibration and repair",
+    "Technical skills",
+    "Water analysis",
+    "Water treatment"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "Bgk0VuW6dDpi3xf",
+   "title": "Client Service Associate - Remote",
+   "company": "LPL Financial",
+   "url": "https://aiapply.co/jobs/Bgk0VuW6dDpi3xf?l=2250f&utm_source=github&utm_medium=readme&utm_content=Bgk0VuW6dDpi3xf&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "PA"
+   ],
+   "salary_min": 48921.6,
+   "salary_max": 81473.6,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Account Management",
+    "Attention to Detail",
+    "Client Management Systems",
+    "Communication",
+    "Customer Service",
+    "Microsoft Excel",
+    "Microsoft Word",
+    "Organization",
+    "Problem Solving",
+    "Time Management"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "LTufKqxEZrbKUJA",
+   "title": "Entry Level AI Engineer",
+   "company": "Red Hawk Technologies",
+   "url": "https://aiapply.co/jobs/LTufKqxEZrbKUJA?l=2250f&utm_source=github&utm_medium=readme&utm_content=LTufKqxEZrbKUJA&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "AZ",
+    "DC",
+    "FL",
+    "IN",
+    "KY",
+    "MI",
+    "MO",
+    "NC",
+    "OH",
+    "TN",
+    "TX",
+    "WI"
+   ],
+   "salary_min": 83200.0,
+   "salary_max": 83200.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Contract",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Agentic AI",
+    "AI Agents",
+    "HTTP",
+    "JavaScript",
+    "JSON",
+    "Large Language Models",
+    "LLM APIs",
+    "Python",
+    "REST APIs",
+    "TypeScript"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "S7esGkabf0EVMZP",
+   "title": "Social Media Assistant (Part-time)",
+   "company": "VICI",
+   "url": "https://aiapply.co/jobs/S7esGkabf0EVMZP?l=2250f&utm_source=github&utm_medium=readme&utm_content=S7esGkabf0EVMZP&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "CA"
+   ],
+   "salary_min": 45760.0,
+   "salary_max": 52000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Part-time",
+   "categories": [
+    "Marketing"
+   ],
+   "skills": [
+    "Content publishing and scheduling",
+    "Content quality assurance",
+    "Content tagging",
+    "Customer communication",
+    "Microsoft Office",
+    "Social media analytics",
+    "Social media copywriting",
+    "Social media management",
+    "Social media platform proficiency",
+    "UTM link creation"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "aRdA7DIu9DPjIi2",
+   "title": "Associate",
+   "company": "BRG",
+   "url": "https://aiapply.co/jobs/aRdA7DIu9DPjIi2?l=2250f&utm_source=github&utm_medium=readme&utm_content=aRdA7DIu9DPjIi2&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 52000.0,
+   "salary_max": 83200.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Part-time",
+   "categories": [
+    "Consulting"
+   ],
+   "skills": [
+    "Client communication",
+    "Data analysis",
+    "Data visualization",
+    "Econometric modeling",
+    "Excel",
+    "Financial modeling",
+    "Problem solving",
+    "Report writing",
+    "Statistical analysis",
+    "Strategic research"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "eX3CICd5D1kZWBM",
+   "title": "Social Media Specialist",
+   "company": "Lithia & Driveway",
+   "url": "https://aiapply.co/jobs/eX3CICd5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=eX3CICd5D1kZWBM&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 40000.0,
+   "salary_max": 60000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Marketing"
+   ],
+   "skills": [
+    "Campaign analytics",
+    "Content calendar management",
+    "Content creation",
+    "Facebook",
+    "Instagram",
+    "Organic social media",
+    "Paid social advertising",
+    "Performance reporting",
+    "Social media campaign management",
+    "Social media management"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "fSDTi56aTSO7Zzj",
+   "title": "Associate Technical Analyst",
+   "company": "Highmark Health",
+   "url": "https://aiapply.co/jobs/fSDTi56aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSDTi56aTSO7Zzj&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "VT",
+    "IN",
+    "MA",
+    "SC",
+    "MI",
+    "CT",
+    "ND",
+    "NY",
+    "TN",
+    "ID",
+    "MO",
+    "IL",
+    "IA",
+    "TX",
+    "CO",
+    "VA",
+    "MD",
+    "NE",
+    "MS",
+    "OH",
+    "WY",
+    "AL",
+    "FL",
+    "OK",
+    "MN",
+    "KS",
+    "AR",
+    "HI",
+    "WV",
+    "AK",
+    "AZ",
+    "SD",
+    "DE",
+    "UT",
+    "NH",
+    "OR",
+    "ME",
+    "MT",
+    "NC",
+    "NM",
+    "DC",
+    "LA",
+    "NJ",
+    "PA",
+    "WI",
+    "GA",
+    "CA",
+    "RI",
+    "KY"
+   ],
+   "salary_min": 58100.0,
+   "salary_max": 91800.0,
+   "salary_period": "year",
+   "experience": "Trainee",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Analytical Skills",
+    "Business Analysis",
+    "Communication",
+    "Defect Management",
+    "Problem-Solving",
+    "Project Lifecycle Support",
+    "Requirements Analysis",
+    "Root Cause Analysis",
+    "Software Testing",
+    "Technical Documentation"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "iOthzWlmuFbQSGE",
+   "title": "Business Analyst, Revenue Operations",
+   "company": "DaVita Kidney Care",
+   "url": "https://aiapply.co/jobs/iOthzWlmuFbQSGE?l=5cca3&utm_source=github&utm_medium=readme&utm_content=iOthzWlmuFbQSGE&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "TN"
+   ],
+   "salary_min": 57784.0,
+   "salary_max": 85000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "Analytical modeling",
+    "Business analysis",
+    "Communication",
+    "Microsoft Excel",
+    "Microsoft PowerPoint",
+    "Problem solving",
+    "Process improvement",
+    "Project management",
+    "Quantitative analysis",
+    "SQL"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "iOwEZslmuFbQSGE",
+   "title": "Wealth Solutions - Investment Advisor",
+   "company": "Empower",
+   "url": "https://aiapply.co/jobs/iOwEZslmuFbQSGE?l=2250f&utm_source=github&utm_medium=readme&utm_content=iOwEZslmuFbQSGE&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 51300.0,
+   "salary_max": 70575.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Asset consolidation",
+    "Client onboarding",
+    "Client relationship management",
+    "CRM systems",
+    "Financial advising",
+    "Financial consultations",
+    "Financial planning",
+    "Investment advisory",
+    "Retirement planning",
+    "Salesforce"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "tAufZ5govkKdfj3",
+   "title": "Internship - Legal",
+   "company": "Anchor QEA",
+   "url": "https://aiapply.co/jobs/tAufZ5govkKdfj3?l=2250f&utm_source=github&utm_medium=readme&utm_content=tAufZ5govkKdfj3&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 47840.0,
+   "salary_max": 47840.0,
+   "salary_period": "year",
+   "experience": "Trainee",
+   "job_type": null,
+   "categories": [
+    "Legal"
+   ],
+   "skills": [
+    "Business Research",
+    "Corporate Documentation",
+    "Critical Thinking",
+    "Legal Research",
+    "Legal Writing",
+    "Microsoft Excel",
+    "Microsoft Office",
+    "Microsoft Outlook",
+    "Research and Analysis",
+    "Time Management"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "wbQfAMPdNF3UVJM",
+   "title": "Technical Intern",
+   "company": "Leidos",
+   "url": "https://aiapply.co/jobs/wbQfAMPdNF3UVJM?l=2250f&utm_source=github&utm_medium=readme&utm_content=wbQfAMPdNF3UVJM&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 41500.0,
+   "salary_max": 75200.0,
+   "salary_period": "year",
+   "experience": "Trainee",
+   "job_type": null,
+   "categories": [
+    "Engineering"
+   ],
+   "skills": [
+    "AutoCAD",
+    "Design and Drafting",
+    "Engineering",
+    "Engineering Documentation",
+    "MicroStation",
+    "Technical Drawing"
+   ],
+   "posted": "2026-12-31T00:00:00Z"
+  },
   {
    "id": "BF2Ph6W6dDpi3xf",
    "title": "Escrow Administrator, I",
@@ -32,42 +787,10 @@
    "posted": "2026-12-30T23:21:49Z"
   },
   {
-   "id": "NB1s5TCmerfySwi",
-   "title": "Analyst",
-   "company": "Econ One Research, Inc.",
-   "url": "https://aiapply.co/jobs/NB1s5TCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NB1s5TCmerfySwi&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "MA",
-    "DC"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Consulting"
-   ],
-   "skills": [
-    "Data Analysis",
-    "Data Management",
-    "Econometrics",
-    "Economic Analysis",
-    "Excel",
-    "Python",
-    "R",
-    "SAS",
-    "Stata",
-    "Statistics"
-   ],
-   "posted": "2026-12-30T22:03:59Z"
-  },
-  {
    "id": "bqgdjNrG6s4ta3T",
    "title": "Digital Customer Success Manager",
    "company": "CyberMaxx",
-   "url": "https://aiapply.co/jobs/bqgdjNrG6s4ta3T?l=2250f&utm_source=github&utm_medium=readme&utm_content=bqgdjNrG6s4ta3T&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/bqgdjNrG6s4ta3T?l=2250f&utm_source=github&utm_medium=readme&utm_content=bqgdjNrG6s4ta3T&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 75000.0,
@@ -91,6 +814,95 @@
     "Stakeholder Management"
    ],
    "posted": "2026-12-30T21:51:13Z"
+  },
+  {
+   "id": "e4ri36d5D1kZWBM",
+   "title": "Software Engineer Intern",
+   "company": "SageSure",
+   "url": "https://aiapply.co/jobs/e4ri36d5D1kZWBM?l=2250f&utm_source=github&utm_medium=readme&utm_content=e4ri36d5D1kZWBM&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Trainee",
+   "job_type": "Internship",
+   "categories": [
+    "Software"
+   ],
+   "skills": [
+    "APIs",
+    "Databases",
+    "Debugging",
+    "Git",
+    "Java",
+    "Object-Oriented Programming",
+    "Problem Solving",
+    "Software Development Fundamentals",
+    "SQL",
+    "Testing"
+   ],
+   "posted": "2026-12-30T19:55:47Z"
+  },
+  {
+   "id": "4vsWYzXAibel2N5",
+   "title": "Public Adjuster 504286",
+   "company": "Metro Public Adjustment",
+   "url": "https://aiapply.co/jobs/4vsWYzXAibel2N5?l=491db&utm_source=github&utm_medium=readme&utm_content=4vsWYzXAibel2N5&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "GA"
+   ],
+   "salary_min": 35000.0,
+   "salary_max": 110000.0,
+   "salary_period": "year",
+   "experience": "Trainee",
+   "job_type": null,
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Communication",
+    "Damage documentation",
+    "Follow-up",
+    "Independent work",
+    "Paperwork completion",
+    "Photography",
+    "Presentation skills",
+    "Property inspection",
+    "Scheduling",
+    "State licensing"
+   ],
+   "posted": "2026-12-30T19:54:07Z"
+  },
+  {
+   "id": "df8C9nUdJQVyuvj",
+   "title": "Marketing Associate (Contract)",
+   "company": "Supplier.io",
+   "url": "https://aiapply.co/jobs/df8C9nUdJQVyuvj?l=2250f&utm_source=github&utm_medium=readme&utm_content=df8C9nUdJQVyuvj&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Trainee",
+   "job_type": "Contract",
+   "categories": [
+    "Marketing"
+   ],
+   "skills": [
+    "Apollo",
+    "Audience Segmentation",
+    "Campaign Management",
+    "Canva",
+    "Content Writing",
+    "Digital Marketing",
+    "Email Marketing",
+    "HubSpot",
+    "Marketing Automation",
+    "WordPress"
+   ],
+   "posted": "2026-12-30T19:16:06Z"
   },
   {
    "id": "gyQwp1FvrwiOFLn",
@@ -213,7 +1025,7 @@
    "id": "qUyO3aiCK0LFpYS",
    "title": "Content Creator",
    "company": "True Talent Solutions Partners",
-   "url": "https://aiapply.co/jobs/qUyO3aiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUyO3aiCK0LFpYS&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/qUyO3aiCK0LFpYS?l=2250f&utm_source=github&utm_medium=readme&utm_content=qUyO3aiCK0LFpYS&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 80000.0,
@@ -411,10 +1223,39 @@
    "posted": "2026-12-30T13:48:28Z"
   },
   {
+   "id": "HI9G9mv98UK2cy5",
+   "title": "Data Engineering Intern (Remote)",
+   "company": "Wurl",
+   "url": "https://aiapply.co/jobs/HI9G9mv98UK2cy5?l=2250f&utm_source=github&utm_medium=readme&utm_content=HI9G9mv98UK2cy5&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Trainee",
+   "job_type": "Internship",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "skills": [
+    "AWS",
+    "Cloud Computing",
+    "Data Consistency",
+    "Data Ingestion",
+    "Data Validation",
+    "Database Management",
+    "ETL",
+    "Monitoring and Alerting",
+    "Python",
+    "SQL"
+   ],
+   "posted": "2026-12-30T10:21:50Z"
+  },
+  {
    "id": "6aD4wXH5JZ6Vhn3",
    "title": "Marketing Operations Technician - Contract",
    "company": "Digital Reach Agency",
-   "url": "https://aiapply.co/jobs/6aD4wXH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aD4wXH5JZ6Vhn3&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/6aD4wXH5JZ6Vhn3?l=2250f&utm_source=github&utm_medium=readme&utm_content=6aD4wXH5JZ6Vhn3&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 72800.0,
@@ -438,6 +1279,35 @@
     "Swoogo"
    ],
    "posted": "2026-12-30T05:19:02Z"
+  },
+  {
+   "id": "jdKtkAWIFAl3OEM",
+   "title": "GenAI Engineer (Python)",
+   "company": "Evolver",
+   "url": "https://aiapply.co/jobs/jdKtkAWIFAl3OEM?l=2250f&utm_source=github&utm_medium=readme&utm_content=jdKtkAWIFAl3OEM&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Trainee",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Algorithms",
+    "Anthropic LLMs",
+    "Data Structures",
+    "Google LLMs",
+    "Meta LLMs",
+    "NumPy",
+    "OpenAI LLMs",
+    "Pandas",
+    "Python",
+    "PyTorch"
+   ],
+   "posted": "2026-12-30T05:00:12Z"
   },
   {
    "id": "nKLqVSboOMr37Rm",
@@ -587,6 +1457,35 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
+   "id": "5oCU6HSbcJW06oy",
+   "title": "Investor Reporting Associate",
+   "company": "Fund Services Group",
+   "url": "https://aiapply.co/jobs/5oCU6HSbcJW06oy?l=2250f&utm_source=github&utm_medium=readme&utm_content=5oCU6HSbcJW06oy&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 45000.0,
+   "salary_max": 60000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "attention to detail",
+    "client relationship management systems",
+    "communication",
+    "data validation",
+    "discrepancy resolution",
+    "fund administration",
+    "investor reporting",
+    "Microsoft Office",
+    "multi-tasking",
+    "organization"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
+  },
+  {
    "id": "6aKzV9H5JZ6Vhn3",
    "title": "Summer Internship: Partner Event Marketing",
    "company": "Cologix",
@@ -612,6 +1511,37 @@
     "Microsoft Office",
     "Partner marketing",
     "Social media marketing"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "7pdmnWRAx6uNV4j",
+   "title": "Project Coordinator, Global Technology",
+   "company": "Agilent Technologies",
+   "url": "https://aiapply.co/jobs/7pdmnWRAx6uNV4j?l=2250f&utm_source=github&utm_medium=readme&utm_content=7pdmnWRAx6uNV4j&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "CA"
+   ],
+   "salary_min": 91849.0,
+   "salary_max": 143514.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Business operations",
+    "Cross-functional collaboration",
+    "Process improvement",
+    "Project coordination",
+    "Project management",
+    "Project planning",
+    "Project scheduling",
+    "Risk management",
+    "Stakeholder management",
+    "Status reporting"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
@@ -776,39 +1706,10 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
-   "id": "GhdbozZDN3RWQUM",
-   "title": "Ancillary Specialist- Remote",
-   "company": "DriveTime",
-   "url": "https://aiapply.co/jobs/GhdbozZDN3RWQUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=GhdbozZDN3RWQUM&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Finance & Accounting"
-   ],
-   "skills": [
-    "Claims Review",
-    "Document Verification",
-    "GAP Claims Adjudication",
-    "GAP Insurance",
-    "High School Diploma",
-    "Insurance Claims",
-    "Problem Solving",
-    "Time Management",
-    "Verbal Communication",
-    "Written Communication"
-   ],
-   "posted": "2026-12-30T00:00:00Z"
-  },
-  {
    "id": "NB1cRrCmerfySwi",
    "title": "2027 Summer Internship Program - Configuration and Automation",
    "company": "CareSource",
-   "url": "https://aiapply.co/jobs/NB1cRrCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NB1cRrCmerfySwi&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/NB1cRrCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NB1cRrCmerfySwi&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 42000.0,
@@ -1081,6 +1982,34 @@
    "posted": "2026-12-30T00:00:00Z"
   },
   {
+   "id": "ctVQRYBRKEhUZTx",
+   "title": "Financial Analyst II, Emergency Medicine",
+   "company": "Mass General Brigham",
+   "url": "https://aiapply.co/jobs/ctVQRYBRKEhUZTx?l=2250f&utm_source=github&utm_medium=readme&utm_content=ctVQRYBRKEhUZTx&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 63648.0,
+   "salary_max": 92570.4,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Budgeting",
+    "Data Analysis",
+    "Data Consolidation",
+    "Excel",
+    "Financial Analysis",
+    "Financial Reporting",
+    "Forecasting",
+    "Healthcare Finance",
+    "Variance Analysis"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
+  },
+  {
    "id": "eX3fvid5D1kZWBM",
    "title": "Field Engineering Intern 2027-2",
    "company": "GE Vernova",
@@ -1164,6 +2093,35 @@
     "Social Media Marketing",
     "Video Content Production",
     "Website Content Management"
+   ],
+   "posted": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "voNLOY57zEn2YHq",
+   "title": "Funding Coordinator",
+   "company": "Zillow",
+   "url": "https://aiapply.co/jobs/voNLOY57zEn2YHq?l=2250f&utm_source=github&utm_medium=readme&utm_content=voNLOY57zEn2YHq&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Closing document review",
+    "Encompass",
+    "Loan origination systems",
+    "MERS",
+    "Microsoft Office",
+    "Mortgage closing",
+    "Mortgage funding",
+    "Mortgage processing",
+    "Settlement agent communication",
+    "Wire transfers"
    ],
    "posted": "2026-12-30T00:00:00Z"
   },
@@ -1373,6 +2331,35 @@
    "posted": "2026-12-29T21:30:53Z"
   },
   {
+   "id": "X5LYWwf0LmV6Fs4",
+   "title": "Associate Claims Representative",
+   "company": "MEM Insurance",
+   "url": "https://aiapply.co/jobs/X5LYWwf0LmV6Fs4?l=2250f&utm_source=github&utm_medium=readme&utm_content=X5LYWwf0LmV6Fs4&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 51616.0,
+   "salary_max": 77424.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Finance & Accounting"
+   ],
+   "skills": [
+    "Claims Administration",
+    "Claims Investigation",
+    "Compensability Evaluation",
+    "Coverage Analysis",
+    "Disability Benefits",
+    "Medical Claims Management",
+    "Reserve Management",
+    "Return-to-Work Coordination",
+    "Subrogation",
+    "Workers' Compensation Claims"
+   ],
+   "posted": "2026-12-29T21:26:27Z"
+  },
+  {
    "id": "gyEMX9FvrwiOFLn",
    "title": "Account Coordinator, Paid Search",
    "company": "DEPT®",
@@ -1407,7 +2394,9 @@
    "company": "Metro Public Adjustment",
    "url": "https://aiapply.co/jobs/Gh6inbZDN3RWQUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=Gh6inbZDN3RWQUM&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
-   "states": [],
+   "states": [
+    "GA"
+   ],
    "salary_min": null,
    "salary_max": null,
    "salary_period": null,
@@ -1425,35 +2414,6 @@
     "Property Inspection"
    ],
    "posted": "2026-12-29T20:33:41Z"
-  },
-  {
-   "id": "sP914IjKulp4kyJ",
-   "title": "Centralized Collections Associate",
-   "company": "Asset Living",
-   "url": "https://aiapply.co/jobs/sP914IjKulp4kyJ?l=2250f&utm_source=github&utm_medium=readme&utm_content=sP914IjKulp4kyJ&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Finance & Accounting"
-   ],
-   "skills": [
-    "Account reconciliation",
-    "Accounts receivable",
-    "Delinquency management",
-    "Eviction procedures",
-    "Fair Housing compliance",
-    "Financial recordkeeping",
-    "General ledger",
-    "Property management",
-    "Property management software",
-    "Rent collection"
-   ],
-   "posted": "2026-12-29T19:45:48Z"
   },
   {
    "id": "0NRXzekW1HFPjOC",
@@ -1549,7 +2509,7 @@
    "id": "FwQGt8sW4tE9fDr",
    "title": "Payroll Processor",
    "company": "Canopy Mortgage LLC",
-   "url": "https://aiapply.co/jobs/FwQGt8sW4tE9fDr?l=2250f&utm_source=github&utm_medium=readme&utm_content=FwQGt8sW4tE9fDr&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/FwQGt8sW4tE9fDr?l=2250f&utm_source=github&utm_medium=readme&utm_content=FwQGt8sW4tE9fDr&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 55000.0,
@@ -1578,7 +2538,7 @@
    "id": "7p48wIRAx6uNV4j",
    "title": "Retention and CRM Associate",
    "company": "Underdog",
-   "url": "https://aiapply.co/jobs/7p48wIRAx6uNV4j?l=2250f&utm_source=github&utm_medium=readme&utm_content=7p48wIRAx6uNV4j&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/7p48wIRAx6uNV4j?l=2250f&utm_source=github&utm_medium=readme&utm_content=7p48wIRAx6uNV4j&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 63000.0,
@@ -1694,7 +2654,7 @@
    "id": "V1lOV6G8MJrCtA9",
    "title": "Portfolio Operations Specialist",
    "company": "Mercer Advisors",
-   "url": "https://aiapply.co/jobs/V1lOV6G8MJrCtA9?l=2250f&utm_source=github&utm_medium=readme&utm_content=V1lOV6G8MJrCtA9&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/V1lOV6G8MJrCtA9?l=2250f&utm_source=github&utm_medium=readme&utm_content=V1lOV6G8MJrCtA9&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": 52000.0,
@@ -1805,35 +2765,6 @@
     "Technology evaluation"
    ],
    "posted": "2026-12-29T11:34:59Z"
-  },
-  {
-   "id": "nJ5iYDboOMr37Rm",
-   "title": "Implementation Specialist",
-   "company": "Nest Veterinary",
-   "url": "https://aiapply.co/jobs/nJ5iYDboOMr37Rm?l=2250f&utm_source=github&utm_medium=readme&utm_content=nJ5iYDboOMr37Rm&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "SaaS Implementation",
-    "Communication Skills",
-    "Customer Enablement",
-    "Healthcare Systems",
-    "Logistics Coordination",
-    "Organizational Skills",
-    "Project Management",
-    "Stakeholder Coordination",
-    "Technical Validation",
-    "Training & Onboarding"
-   ],
-   "posted": "2026-12-29T04:20:01Z"
   },
   {
    "id": "6aD4hwH5JZ6Vhn3",
@@ -2130,7 +3061,7 @@
    "id": "QxRk0E9ALzIqX3l",
    "title": "Financial Analyst II, Financial Planning & Analysis",
    "company": "Ascensus",
-   "url": "https://aiapply.co/jobs/QxRk0E9ALzIqX3l?l=2250f&utm_source=github&utm_medium=readme&utm_content=QxRk0E9ALzIqX3l&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/QxRk0E9ALzIqX3l?l=2250f&utm_source=github&utm_medium=readme&utm_content=QxRk0E9ALzIqX3l&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [
     "MA"
@@ -2504,6 +3435,38 @@
    "posted": "2026-12-28T23:06:36Z"
   },
   {
+   "id": "PrB1ob3dcbfOhCu",
+   "title": "Service Desk Technician I",
+   "company": "Ntiva, Inc.",
+   "url": "https://aiapply.co/jobs/PrB1ob3dcbfOhCu?l=2250f&utm_source=github&utm_medium=readme&utm_content=PrB1ob3dcbfOhCu&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [
+    "VA",
+    "MD"
+   ],
+   "salary_min": 37000.0,
+   "salary_max": 48000.0,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Full-time",
+   "categories": [
+    "Technology"
+   ],
+   "skills": [
+    "Active Directory",
+    "Customer Service",
+    "DNS",
+    "Exchange Online",
+    "IT Help Desk Support",
+    "Microsoft 365 Administration",
+    "Networking",
+    "Technical Troubleshooting",
+    "Ticket Management",
+    "Windows Operating Systems"
+   ],
+   "posted": "2026-12-28T22:13:46Z"
+  },
+  {
    "id": "4vbGPfXAibel2N5",
    "title": "Process Server - Harrison County",
    "company": "ProVest",
@@ -2564,35 +3527,6 @@
    "posted": "2026-12-28T21:35:38Z"
   },
   {
-   "id": "bqBpzTrG6s4ta3T",
-   "title": "Email Marketing Coordinator",
-   "company": "Ingenius Prep",
-   "url": "https://aiapply.co/jobs/bqBpzTrG6s4ta3T?l=2250f&utm_source=github&utm_medium=readme&utm_content=bqBpzTrG6s4ta3T&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 50000.0,
-   "salary_max": 60000.0,
-   "salary_period": "year",
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Marketing"
-   ],
-   "skills": [
-    "AI tools",
-    "Campaign analytics",
-    "Claude",
-    "CRM management",
-    "Email campaign management",
-    "Email marketing",
-    "HubSpot",
-    "Marketing automation",
-    "Marketing copywriting",
-    "Webinar coordination"
-   ],
-   "posted": "2026-12-28T20:49:22Z"
-  },
-  {
    "id": "df3RXtUdJQVyuvj",
    "title": "Molecular Biology Technical SETA - #974",
    "company": "Allen Integrated Solutions",
@@ -2620,6 +3554,33 @@
     "Technoeconomic analysis"
    ],
    "posted": "2026-12-28T20:26:45Z"
+  },
+  {
+   "id": "fv3c2B6aTSO7Zzj",
+   "title": "Entry Level Management and Consultant",
+   "company": "Spade Recruiting",
+   "url": "https://aiapply.co/jobs/fv3c2B6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fv3c2B6aTSO7Zzj&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_period": null,
+   "experience": "Trainee",
+   "job_type": "Full-time",
+   "categories": [
+    "Consulting"
+   ],
+   "skills": [
+    "client relations",
+    "communication",
+    "consultation",
+    "customer service",
+    "digital forms",
+    "organization",
+    "record keeping",
+    "training and mentorship"
+   ],
+   "posted": "2026-12-28T18:52:54Z"
   },
   {
    "id": "NBMAzgCmerfySwi",
@@ -2825,7 +3786,7 @@
    "id": "fSJzdc6aTSO7Zzj",
    "title": "Expense Analyst-Corporate Relocation",
    "company": "Bristol Global Mobility",
-   "url": "https://aiapply.co/jobs/fSJzdc6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSJzdc6aTSO7Zzj&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/fSJzdc6aTSO7Zzj?l=2250f&utm_source=github&utm_medium=readme&utm_content=fSJzdc6aTSO7Zzj&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [],
    "salary_min": null,
@@ -2849,35 +3810,6 @@
     "Tax Reporting"
    ],
    "posted": "2026-12-28T16:09:12Z"
-  },
-  {
-   "id": "OHCGLO4nDoiWVSY",
-   "title": "National Client Service Specialist",
-   "company": "Mercer Advisors",
-   "url": "https://aiapply.co/jobs/OHCGLO4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OHCGLO4nDoiWVSY&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Finance & Accounting"
-   ],
-   "skills": [
-    "Account Maintenance",
-    "Client Issue Resolution",
-    "Client Service",
-    "Compliance",
-    "Data Integrity",
-    "Financial Services",
-    "Money Movement Processing",
-    "Operations Support",
-    "Verbal Communication",
-    "Written Communication"
-   ],
-   "posted": "2026-12-28T16:03:30Z"
   },
   {
    "id": "fpySs6aTSO7Zzj3",
@@ -3110,6 +4042,35 @@
    "posted": "2026-12-28T00:00:00Z"
   },
   {
+   "id": "7p2c3nRAx6uNV4j",
+   "title": "Health Care Affairs Research Fellow",
+   "company": "Association of American Medical Colleges",
+   "url": "https://aiapply.co/jobs/7p2c3nRAx6uNV4j?l=2250f&utm_source=github&utm_medium=readme&utm_content=7p2c3nRAx6uNV4j&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
+   "remote": "Fully remote",
+   "states": [],
+   "salary_min": 62691.2,
+   "salary_max": 62691.2,
+   "salary_period": "year",
+   "experience": "Junior",
+   "job_type": "Part-time",
+   "categories": [
+    "Science & Research"
+   ],
+   "skills": [
+    "Claims data",
+    "Data analysis",
+    "Data collection",
+    "Healthcare data analysis",
+    "Literature review",
+    "Medicare payment policy",
+    "Presentation skills",
+    "Quantitative research",
+    "Research writing",
+    "Statistical analysis"
+   ],
+   "posted": "2026-12-28T00:00:00Z"
+  },
+  {
    "id": "7p417vRAx6uNV4j",
    "title": "Specialist, Compliance Content & Partner Firms (JD Required)",
    "company": "TRACE International, Inc.",
@@ -3204,7 +4165,7 @@
    "id": "GhORTGZDN3RWQUM",
    "title": "Marketing Coordinator (West)",
    "company": "Cable ONE",
-   "url": "https://aiapply.co/jobs/GhORTGZDN3RWQUM?l=44e66&utm_source=github&utm_medium=readme&utm_content=GhORTGZDN3RWQUM&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
+   "url": "https://aiapply.co/jobs/GhORTGZDN3RWQUM?l=44e66&utm_source=github&utm_medium=readme&utm_content=GhORTGZDN3RWQUM&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
    "remote": "Fully remote",
    "states": [
     "MO"
@@ -3655,35 +4616,6 @@
    "posted": "2026-12-28T00:00:00Z"
   },
   {
-   "id": "iOy5iglmuFbQSGE",
-   "title": "Accounts Receivable Specialist Remote",
-   "company": "Labcorp",
-   "url": "https://aiapply.co/jobs/iOy5iglmuFbQSGE?l=2250f&utm_source=github&utm_medium=readme&utm_content=iOy5iglmuFbQSGE&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 36920.0,
-   "salary_max": 43680.0,
-   "salary_period": "year",
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Finance & Accounting"
-   ],
-   "skills": [
-    "Accounts receivable",
-    "Explanation of Benefits (EOB)",
-    "Healthcare revenue cycle",
-    "Insurance claims",
-    "Macros",
-    "Microsoft Excel",
-    "Payer research",
-    "Payment posting",
-    "Reconciliation",
-    "Remittance processing"
-   ],
-   "posted": "2026-12-28T00:00:00Z"
-  },
-  {
    "id": "j3M2eLAWIFAl3OE",
    "title": "Business Process Technology Intern",
    "company": "Voya Financial",
@@ -4065,211 +4997,6 @@
     "SQL"
    ],
    "posted": "2026-12-25T16:54:53Z"
-  },
-  {
-   "id": "0N7WqHkW1HFPjOC",
-   "title": "Project Coordinator, Research & Development",
-   "company": "Albert B Sabin Vaccine Institute Inc",
-   "url": "https://aiapply.co/jobs/0N7WqHkW1HFPjOC?l=2250f&utm_source=github&utm_medium=readme&utm_content=0N7WqHkW1HFPjOC&utm_job_tier=2&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 62000.0,
-   "salary_max": 68000.0,
-   "salary_period": "year",
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Science & Research"
-   ],
-   "skills": [
-    "Deliverable tracking",
-    "Document control",
-    "Financial reconciliation",
-    "Microsoft Office",
-    "Microsoft Project",
-    "Project coordination",
-    "Project management",
-    "Project scheduling",
-    "Reporting",
-    "Smartsheet"
-   ],
-   "posted": "2026-12-24T18:25:45Z"
-  },
-  {
-   "id": "NBpdDfCmerfySwi",
-   "title": "Legal Operations Associate, Compliance & Automation (Remote)",
-   "company": "Jerry.ai",
-   "url": "https://aiapply.co/jobs/NBpdDfCmerfySwi?l=2250f&utm_source=github&utm_medium=readme&utm_content=NBpdDfCmerfySwi&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "AZ",
-    "CA",
-    "CO",
-    "FL",
-    "GA",
-    "IL",
-    "MA",
-    "NV",
-    "NJ",
-    "NC",
-    "OR",
-    "TN",
-    "TX",
-    "UT",
-    "VA"
-   ],
-   "salary_min": 65000.0,
-   "salary_max": 90000.0,
-   "salary_period": "year",
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Legal"
-   ],
-   "skills": [
-    "AI Automation",
-    "Audit Management",
-    "Compliance Management",
-    "Consumer Escalation Investigation",
-    "Contract Review",
-    "Legal Operations",
-    "Legal Research",
-    "Marketing Compliance",
-    "Regulatory Compliance",
-    "Regulatory Monitoring"
-   ],
-   "posted": "2026-12-24T17:28:36Z"
-  },
-  {
-   "id": "GhfytbZDN3RWQUM",
-   "title": "Legal Associate, Commercial (Insurtech, Remote)",
-   "company": "Jerry.ai",
-   "url": "https://aiapply.co/jobs/GhfytbZDN3RWQUM?l=2250f&utm_source=github&utm_medium=readme&utm_content=GhfytbZDN3RWQUM&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [
-    "AZ",
-    "CA",
-    "CO",
-    "FL",
-    "GA",
-    "MA",
-    "NV",
-    "NJ",
-    "NC",
-    "OR",
-    "TN",
-    "TX",
-    "UT",
-    "VA"
-   ],
-   "salary_min": 80000.0,
-   "salary_max": 110000.0,
-   "salary_period": "year",
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Legal"
-   ],
-   "skills": [
-    "Consumer Protection Law",
-    "Contract Drafting",
-    "Contract Negotiation",
-    "Contract Review",
-    "Insurance Law",
-    "Legal Research",
-    "Legal Writing",
-    "Licensing",
-    "Privacy Law",
-    "Regulatory Compliance"
-   ],
-   "posted": "2026-12-24T17:26:59Z"
-  },
-  {
-   "id": "OH8aVv4nDoiWVSY",
-   "title": "Software Developer 2",
-   "company": "Oracle",
-   "url": "https://aiapply.co/jobs/OH8aVv4nDoiWVSY?l=2250f&utm_source=github&utm_medium=readme&utm_content=OH8aVv4nDoiWVSY&utm_job_tier=1&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Software"
-   ],
-   "skills": [
-    "Algorithm Design",
-    "Data Structures",
-    "Dynamic Programming",
-    "Java",
-    "JavaScript",
-    "Object-Oriented Design",
-    "React",
-    "TypeScript",
-    "Unified Modeling Language",
-    "User Interface Development"
-   ],
-   "posted": "2026-12-24T15:22:22Z"
-  },
-  {
-   "id": "bqTegkrG6s4ta3T",
-   "title": "Accounts Receivable (AR) Associate",
-   "company": "Upstream Rehabilitation",
-   "url": "https://aiapply.co/jobs/bqTegkrG6s4ta3T?l=2250f&utm_source=github&utm_medium=readme&utm_content=bqTegkrG6s4ta3T&utm_job_tier=3&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": 31200.0,
-   "salary_max": 37440.0,
-   "salary_period": "year",
-   "experience": "Junior",
-   "job_type": "Full-time",
-   "categories": [
-    "Finance & Accounting"
-   ],
-   "skills": [
-    "Accounts receivable",
-    "Commercial insurance",
-    "Explanation of Benefits (EOB) review",
-    "Insurance claim resolution",
-    "Medicare",
-    "Microsoft Office",
-    "Oral communication",
-    "Payer information verification",
-    "Revenue cycle management",
-    "Written communication"
-   ],
-   "posted": "2026-12-24T13:53:49Z"
-  },
-  {
-   "id": "A8NbRFyy13eONSw",
-   "title": "Italian Linguistic Projects (Remote) | Sigma AI",
-   "company": "Sigma Group",
-   "url": "https://aiapply.co/jobs/A8NbRFyy13eONSw?l=2250f&utm_source=github&utm_medium=readme&utm_content=A8NbRFyy13eONSw&utm_job_tier=4&utm_campaign=entry-level-remote-jobs",
-   "remote": "Fully remote",
-   "states": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_period": null,
-   "experience": "Junior",
-   "job_type": "Temporary",
-   "categories": [
-    "Technology"
-   ],
-   "skills": [
-    "Attention to detail",
-    "Audio annotation",
-    "Basic computer skills",
-    "Content rating",
-    "Content validation",
-    "Data annotation",
-    "English fluency",
-    "Italian fluency",
-    "Localization",
-    "Transcription"
-   ],
-   "posted": "2026-12-24T10:33:34Z"
   }
  ]
 }
